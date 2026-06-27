@@ -1,0 +1,26 @@
+[
+  {
+    "id": "045b30ec-907f-4a11-b7a8-3a17156ca546",
+    "title": "Learn React",
+    "description": "Study hooks and routing",
+    "completed": false,
+    "priority": "High",
+    "dueDate": "2026-07-01"
+  },
+  {
+    "id": "949e1db3-b005-48ac-a0e1-997112c7d53a",
+    "title": "workout",
+    "description": "preworkout meal",
+    "completed": false,
+    "priority": "High",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "d0d2802f-44e6-4cd2-a0a7-ef737ee8c6de",
+    "title": "Eat properly",
+    "description": "take small steps",
+    "completed": false,
+    "priority": "High",
+    "dueDate": "2026-12-31"
+  }
+]
